@@ -16,3 +16,4 @@ values ('john',30,10000),('arul',28,10000),('gopi',30,10000);
 select * from employees;
 
 
+
